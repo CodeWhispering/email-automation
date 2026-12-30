@@ -1,0 +1,15 @@
+nome;email;empresa;vencimento;valor;anexo
+Ana Souza;ana.souza@example.com;Padaria Pão Dourado;15/12/2026;189,90;boleto-ana-souza.pdf
+Bruno Lima;bruno.lima@example.com;Oficina Lima;15/12/2026;249,00;boleto-bruno-lima.pdf
+Carla Mendes;carla@caixa-cheia.test;Ateliê Carla;15/12/2026;129,90;boleto-carla-mendes.pdf
+Diego Rocha;diego.rocha@example.com;;20/12/2026;89,90;boleto-diego-rocha.pdf
+Elisa Prado;elisa.prado@example.com;Clínica Bem-Estar;20/12/2026;459,00;boleto-elisa-prado.pdf
+Fábio Nunes;fabio.nunes@gmail;Mercadinho Nunes;20/12/2026;139,90;boleto-fabio-nunes.pdf
+Gabriela Torres;gabriela@inexistente.test;Studio GT;20/12/2026;199,90;boleto-gabriela-torres.pdf
+Heitor Alves;heitor.alves@example.com;Alves Contabilidade;22/12/2026;349,00;boleto-heitor-alves.pdf
+Ana Souza;Ana.Souza@example.com;Padaria Pão Dourado;15/12/2026;189,90;boleto-ana-souza.pdf
+Isabela Costa;isabela.costa@example.com;Costa Imóveis;22/12/2026;279,90;boleto-isabela-costa.pdf
+João Pedro Martins;joao.martins@example.com;JP Informática;22/12/2026;159,90;boleto-joao-martins.pdf
+Karen Oliveira;karen.oliveira@example.com;Doces da Karen;27/12/2026;99,90;boleto-karen-oliveira.pdf
+Lucas Ferreira;lucas.ferreira@example.com;Ferreira Transportes;27/12/2026;529,00;boleto-lucas-ferreira.pdf
+Marina Ribeiro;marina.ribeiro@example.com;Ribeiro Arquitetura;27/12/2026;319,90;

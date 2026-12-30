@@ -1,0 +1,35 @@
+{
+  "name": "email-automation",
+  "version": "1.0.0",
+  "description": "Remessa: envio de e-mails em massa a partir de uma planilha, com mala direta ({nome}), anexo por destinatário, agendamento, ritmo por minuto, novas tentativas, registro de entrega e descadastro com um clique. SMTP pelo .env, fila em SQLite.",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "demo": "node scripts/demo.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "caixa": "node scripts/caixa-local.mjs",
+    "anexos": "node scripts/gerar-anexos.mjs"
+  },
+  "author": "NullVulp",
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource/lexend": "^5.3.1",
+    "@fontsource/petrona": "^5.3.1",
+    "@fontsource/ubuntu-mono": "^5.3.1",
+    "nodemailer": "^10.6.6"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1",
+    "mailparser": "^3.15.4",
+    "smtp-server": "^3.21.11",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  }
+}
