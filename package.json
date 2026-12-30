@@ -12,7 +12,7 @@
     "caixa": "node scripts/caixa-local.mjs",
     "anexos": "node scripts/gerar-anexos.mjs"
   },
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "dependencies": {
     "@fontsource/lexend": "^5.3.1",

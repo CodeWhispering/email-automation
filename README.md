@@ -2,7 +2,7 @@
 
 # Remessa — envio de e-mails em massa
 
-[![Testes](https://github.com/NullVulp/email-automation/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/email-automation/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/email-automation/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/email-automation/actions/workflows/testes.yml)
 
 O Remessa manda e-mails personalizados para uma lista que vem de uma planilha: boletos do mês, aviso de recesso, cobrança, newsletter de clientes. A mensagem usa os campos da planilha, como `Olá, {nome}!`, e **cada pessoa pode receber o próprio anexo** (o boleto dela, por exemplo).
 
